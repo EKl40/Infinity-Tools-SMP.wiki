@@ -50,7 +50,11 @@ Multiple scripts may share some files (specially helpers) so overwrite if asked 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
-**Some tools have extra dependencies, check this [section](./Binaries-usage))**
+**Some tools may require additional components**, but they are **optional**:
+- [Playback Statistics](https://www.foobar2000.org/components/view/foo_playcount): Component required to retrieve playback statistics.
+- [Enhanced Playback Statistics](https://www.foobar2000.org/components/view/foo_enhanced_playcount): Component required to retrieve playback statistics.
+
+**There are also extra binaries dependencies, check this [section](./Binaries-usage))**
 
 **Additionally, some fonts are required on the system**: Font Awesome (v4.7.0+), Arial Unicode MS, Segoe UI and Tahoma.
 
