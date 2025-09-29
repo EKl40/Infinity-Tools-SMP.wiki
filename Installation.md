@@ -37,7 +37,7 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
-Close all these SMP/JSplitter windows and follow the instructions at the UI.
+Close all these SMP/JSplitter windows and follow the instructions at the UI. After that you can directly add buttons to the toolbar as explained **[here](./Toolbar-Configuration)**.
 
 ## As script file (not recommended)
 Copy all files from the zip into a folder within foobar profile path. For ex: '[profile]\xxx-scripts\'. 
