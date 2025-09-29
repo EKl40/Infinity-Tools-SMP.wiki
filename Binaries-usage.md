@@ -11,6 +11,6 @@ Unix-like systems, using wine, will probably require to use the 32 bit executabl
 # Setting
 In case you need to change the binaries path, it may be tweaked at: 
 
-`'[PROFILE FOLDER]\js_data\presets\global\globSettings.json'. `
+`[PROFILE FOLDER]\js_data\presets\global\globSettings.json `
 
 In any case it should be a path within foobar2000 profile folder. Note you may also use symlinks or junctions to avoid duplication, but don't ask for support or guidance about this.
