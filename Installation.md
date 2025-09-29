@@ -50,7 +50,7 @@ Multiple scripts may share some files (specially helpers) so overwrite if asked 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
-**To use ffprobe, check this [section](./FFprobe-usage)**
+**Some tools have extra dependencies, check this [section](./Binaries-usage))**
 
 **Additionally, some fonts are required on the system**: Font Awesome (v4.7.0+), Arial Unicode MS, Segoe UI and Tahoma.
 
