@@ -8,7 +8,7 @@ Download '_binaries_x[architecture].zip', depending on your OS architecture (x86
 
 Unix-like systems, using wine, will probably require to use the 32 bit executable.
 
-# Setting
+# Binaries path setting
 In case you need to change the binaries path, it may be tweaked at: 
 
 `[PROFILE FOLDER]\js_data\presets\global\globSettings.json `
