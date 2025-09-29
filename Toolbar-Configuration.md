@@ -15,4 +15,6 @@ New buttons can be added within foobar by pressing right click on it (anywhere).
 * **Stats:** statistics related tools. Like [Wrapped-SMP](https://github.com/regorxxx/Wrapped-SMP) (download separately).
 * **Utils:** other not music-related tools. Like [AutoBackup-SMP](https://github.com/regorxxx/AutoBackup-SMP) (download separately).
 
+**Note the links above are just for information purposes, since everything is already included on the package.** There is no need to download additional things.
+
 ![btfw1](https://user-images.githubusercontent.com/83307074/168111803-e2ea5d07-4e0d-4ee4-9508-466b4be19faa.gif)
