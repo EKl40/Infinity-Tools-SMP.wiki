@@ -1,3 +1,15 @@
+## Out of memory errors
+```
+Error: JSplitter v3.7.6 ({86BB0E71-DE6C-4480-BFA5-673B29F223E1}: XXX)
+Out of memory: 1332/1073741824 bytes
+```
+On some setups after loading a script or while running, specially with large libraries (> 100K tracks), it may be possible that the JS host crashes with an Out of Memory error (like the one above). Unfortunately that's a components limitation, in particular in x86 setups, since it can not have access to the required amount of RAM for processing. There are multiple possibilities.
+
+- Whenever possible, reduce the number of tracks you are applying a tool at. For ex. try not to put your entire library on a single playlist.
+- Usex 64 foobar2000 along x64 components. Check if your preferred JS host provides a x64 version.
+- Setting a higher RAM limit at the JS host. Input the highest number you can at the following setting (both SMP and JSplitter offer similar options):
+<img width="736" height="542" alt="{0D9533EC-6175-4851-B10D-45AAB92250C6}" src="https://github.com/user-attachments/assets/96426e17-b2c4-4cb3-9e69-37990b602fd0" />
+
 ## Crash at startup when trying to load the script on a panel on portable installs
 After loading a script into a panel, the panel may crash if foobar does not has the required [full] access to the folder where the scripts reside. This may happen in portable installations since Win 11 restrict permissions to folders outside 'Program Files' or 'Users'. Ask at foobar forums for support.
 
