@@ -7,7 +7,7 @@ On some setups after loading a script or while running, specially with large lib
 
 - Whenever possible, reduce the number of tracks you are applying a tool at. For ex. try not to put your entire library on a single playlist.
 - Music Map related features are specially memory intensive. Avoid it if the following tips are not enough to support your RAM usage.
-- Usex 64 foobar2000 along x64 components. Check if your preferred JS host provides a x64 version.
+- Use x64 foobar2000 along x64 components. Check if your preferred JS host provides a x64 version.
 - Setting a higher RAM limit at the JS host. Input the highest number you can at the following setting (both SMP and JSplitter offer similar options):
 <img width="736" height="542" alt="{0D9533EC-6175-4851-B10D-45AAB92250C6}" src="https://github.com/user-attachments/assets/96426e17-b2c4-4cb3-9e69-37990b602fd0" />
 
