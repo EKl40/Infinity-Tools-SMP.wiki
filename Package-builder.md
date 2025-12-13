@@ -1,4 +1,4 @@
-At the root of the repository, a file named '_createPackage.bat' can be found. It may be used to automatize the creation of the package file directly from the repository (i.e. for [nightly releases](./Installation#nightly-versions)).
+At the root of the repository, a file named '_createPackage.bat' can be found. It may be used to automatize the creation of the package file directly from the repository (i.e. for [nightly releases](./Installation#nightly-releases)).
 
 It's usage is pretty straightforward, just follow the instructions on the CMD window:
 ![image](https://user-images.githubusercontent.com/83307074/236962775-bde748ac-e4d7-43b3-8dd8-c066f510f639.png)
