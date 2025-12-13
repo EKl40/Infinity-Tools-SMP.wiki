@@ -6,9 +6,7 @@ First thing required is a component which will host the script files (in JS lang
 4. Add buttons to [toolbar](./Toolbar-Configuration).
 
 ## Spider Monkey Panel (SMP) / JSplitter installation
-**[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
-
-For SMP and foobar v1.6+, It's recommended to download this [v1 mod](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component) which includes some improvements (see [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Spider%20Monkey%20Panel)). If you are on foobar2000 v2+ then use this [v2 mod](https://github.com/marc2k3/foo_spider_monkey_panel) instead.
+**[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time. Different foobar2000 versions and architectures (x86 and x64) require different JS Host versions, check this [page for more info](./SMP-vs-JSplitter-notes).
 
 Add the component to your foofar2000 installation at the Preferences\Components section. Then click install and load the component file.
 
