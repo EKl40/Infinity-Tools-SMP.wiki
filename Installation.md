@@ -29,7 +29,7 @@ After a panel has been added to the current UI, it must be configured to load th
 ## As package (recommended)
 Download the package zip file at the releases or nightly page (*), and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window. The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
 
-(*) Note the nightly link may require to unzip the file first. Check the package is named like 'XXX-SMP-X-X-X-package.zip'.
+(*) Note the nightly link may require to unzip the file first. Check the package is named like '\*-SMP-\*-\*-\*-package.zip'.
 
 ![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac)![image](https://github.com/user-attachments/assets/6634296c-f36d-41c8-839e-c3d8e6909fb3)
 
