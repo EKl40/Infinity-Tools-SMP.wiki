@@ -1,9 +1,9 @@
-As noted on the [ installation page](./Installation), both **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/)** and **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378)** components are compatible.
+As noted on the [installation page](./Installation), both **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/)** and **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378)** components are compatible.
 
 A few notes about these components:
 * Both SMP and JSplitter supports x86 and x64 architectures.
-  * SMP x86: [GitHub](https://github.com/marc2k3/spider-monkey-panel-x86) or [Hydrogenaudio forum](hydrogenaudio.org/index.php/topic,116669.new.html#new)
-  * SMP x64: [GitHub](https://github.com/marc2k3/spider-monkey-panel-x64) or [Hydrogenaudio forum](hydrogenaudio.org/index.php/topic,116669.new.html#new)
+  * SMP x86: [GitHub](https://github.com/marc2k3/spider-monkey-panel-x86) or [Hydrogenaudio forum](https://hydrogenaudio.org/index.php/topic,116669.new.html#new)
+  * SMP x64: [GitHub](https://github.com/marc2k3/spider-monkey-panel-x64) or [Hydrogenaudio forum](https://hydrogenaudio.org/index.php/topic,116669.new.html#new)
   * SMP x86 (foobar v1.6): [GitHub](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component)
   * JSplitter: [foobar2000.club](https://foobar2000.club/forum/viewtopic.php?t=6378) or [Hydrogenaudio forum](https://hydrogenaud.io/index.php/topic,126743.0.html)
 * To simplify, JSplitter can be considered a component merging a Splitter element + SMP panel within the same UI panel. As splitter, it may contain multiple child panels. People with some kind of JS knowledge or advanced UI needs will surely prefer tinkering with JSplitter.
