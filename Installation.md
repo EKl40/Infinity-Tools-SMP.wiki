@@ -2,7 +2,7 @@
 First thing required is a component which will host the script files (in JS language) provided by this repository; this component adds new UI panels which may be added to any layout to load such scripts. In resume, these are the following steps:
 1. Download and install a compatible script [host component](./Installation#spider-monkey-panel-smp--jsplitter-installation).
 2. Add a script host panel to your [UI layout](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
-3. Download and install the script files (as [package](./Installation#as-package-recommended) or [file](./Installation#as-script-file-not-recommended)). 
+3. Download and install the script files (as [package](./Installation#as-package-recommended)).
 4. Add buttons to [toolbar](./Toolbar-Configuration).
 
 ## Spider Monkey Panel (SMP) / JSplitter installation
