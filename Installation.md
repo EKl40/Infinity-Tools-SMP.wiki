@@ -19,9 +19,9 @@ An SMP or JSplitter panel must be added to the current layout anywhere on the UI
 
 Multiple SMP or JSplitter panels can be added to a layout (being totally independent entities), therefore multiple script panels may be added. 
 
-After a panel has been added to the current UI, it must be configured to load the main script file (**different for every script/package**), either as package or file (**as required on the next steps below**). It can be done by right clicking on the blank SMP/JSplitter panel.
+After a panel has been added to the current UI, it must be configured to load the package file (**as required on the next steps below**). It can be done by right clicking on the blank SMP/JSplitter panel.
 
-![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
+<img width="673" height="528" alt="layout_03" src="https://github.com/user-attachments/assets/5e00043b-ec71-40a5-b0f9-cd3a310725e4" />
 
 **Set an unique name for the panel so popups can use it instead of panel UUIDs.**
 
